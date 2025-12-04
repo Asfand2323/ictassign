@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><button class="toggle-button" onclick="toggleTheme()">☀️ Toggle Dark Mode 🌙</button></li>
+        </ul>
+    </nav>
+
+    <main class="contact-page">
+        <h1>Get in Touch 📧</h1>
+        <p>I am open to collaboration and learning opportunities. Feel free to send a message!</p>
+
+        <form id="contactForm" onsubmit="return validateForm(event)" class="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="styled-button">Send Message</button>
+        </form>
+
+        <div class="social-links">
+            <h2>Connect on Social Media</h2>
+            <ul>
+                <li><a href="#">LinkedIn</a></li>
+                <li><a href="#">GitHub</a></li>
+                <li><a href="#">Email</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <a href="Home.html" class="back-link">Return to Homepage</a>
+
+    <script src="script.js"></script> 
+
+</body>
+<img src="contactim.png" class="alignimage" style="margin-top:100px;width:5%">
+</html>
